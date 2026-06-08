@@ -1,4 +1,10 @@
-# Hi 👋, I'm Satyam Anand
+<div align="center">
+
+# Hi I'm Satyam_Anand 👋
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=6A5ACD&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;MERN+Stack+Developer;Open+Source+Contributor;CSBS+Student" />
+
+</div>
 
 🎓 B.Tech CSE (Business Systems) @ Techno Main Salt Lake
 💻 Passionate about Web Development, AI and Machine Learning
